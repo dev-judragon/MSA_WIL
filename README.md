@@ -1,1 +1,1 @@
-# MSA_WIL
+# sparta-msa-wil
